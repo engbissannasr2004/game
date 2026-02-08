@@ -1,0 +1,40 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+.game{
+    width: 390px;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+    margin: auto;
+    /* font-weight: bold; */
+}
+.title{
+    background-color: #f25;
+    padding: 18px 0;
+    margin: 5px 0;
+    font-size:30px;
+}
+span{
+    color: #fa0;
+}
+.square{
+    width: 125px;
+    height: 125px;
+    background: #f25;
+    float: left;
+    margin: 2px;
+    font-size: 80px;
+}
+.square:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+
+
+
+
